@@ -5,7 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
   <title>CEHDR – Make an Impact | UC Irvine</title>
   <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet"/>
-  <style>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
     :root {
       --uci-blue: #0064A4;
@@ -21,32 +22,54 @@
     }
     body { font-family: 'Open Sans', sans-serif; color: var(--text-dark); background: var(--white); line-height: 1.7; }
 
+    .giving-tuesday-banner { background: #ffd22a; }
+    .giving-tuesday-link, .giving-tuesday-image { display: block; width: 100%; }
+    .giving-tuesday-image { height: clamp(115px,9.5vw,205px); object-fit: cover; object-position: center; }
+    .visually-hidden { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
+    .giving-tuesday-mobile { display: none; }
+    @media (max-width:700px) {
+      .giving-tuesday-image { display: none; }
+      .giving-tuesday-mobile { display: block; padding: 18px 22px 20px; color: #07366d; text-align: center; background: radial-gradient(ellipse at 18% 0%,#fff4b8,transparent 56%),linear-gradient(115deg,#ffe46b,#ffd22a 58%,#ffbf20); }
+      .giving-tuesday-mobile span { display: block; }
+      .giving-tuesday-mobile-date { width: max-content; margin: 0 auto; padding: 6px 22px; background: #07366d; border: 2px solid #f9d36b; clip-path: polygon(0 0,100% 0,calc(100% - 12px) 50%,100% 100%,0 100%,12px 50%); color: #fff; font-size: .72rem; font-weight: 800; letter-spacing: .08em; }
+      .giving-tuesday-mobile-date em { color: #ffe6a1; font-style: normal; }
+      .giving-tuesday-mobile-title { margin: 7px auto 4px; font: 900 1.5rem/1.2 'Arial Black',Arial,sans-serif; }
+      .giving-tuesday-mobile-cta { width: max-content; margin: 12px auto 0; padding: 8px 18px; background: linear-gradient(165deg,#2a9fa1 0%,#006e73 46%,#00575e 100%); border: 2px solid #f9d36b; border-radius: 7px; color: #fff; font-size: .9rem; font-weight: 800; }
+    }
+    .giving-tuesday-link:focus-visible { outline: 3px solid #07366d; outline-offset: -6px; }
+
     .top-bar { background: var(--uci-dark); color: var(--uci-gold); text-align: center; padding: 10px 20px; font-size: 0.78rem; letter-spacing: 1.2px; font-weight: 700; text-transform: uppercase; }
     .wp-block-columns, .wp-block-column, .wp-block-column>div { 
       margin: 0 !important;
     }
     .hero-impact {
-      position: relative; width: 100%; padding: 38px 0;
-      background: linear-gradient(135deg, #0B2545 0%, #0064A4 45%, #1A8A7A 100%);
-      display: flex; align-items: center; justify-content: center; text-align: center; overflow: hidden;
+      position: relative; width: 100%; min-height: 570px; padding: 64px 0 55px;
+      background: linear-gradient(90deg,rgba(4,33,68,.96) 0%,rgba(4,33,68,.91) 42%,rgba(4,33,68,.38) 64%,rgba(4,33,68,.06) 100%),url('https://sites.uci.edu/cehdr/files/2026/12/giving-tuesday-hero.png') right center/cover no-repeat;
+      display: flex; align-items: flex-start; justify-content: flex-start; text-align: left; overflow: hidden;
     }
     .hero-impact::before {
       content: ''; position: absolute; inset: 0;
       /* background: url('your-hero-image.jpg') center/cover no-repeat; */
       opacity: 0.22;
     }
-    .hero-impact::after {
-      content: ''; position: absolute; width: 700px; height: 700px;
-      border-radius: 50%; border: 2px solid rgba(255,210,0,0.15);
-      top: -200px; right: -200px; pointer-events: none;
-    }
-    .hero-inner { position: relative; z-index: 2; padding: 0 30px; }
-    .hero-eyebrow { display: inline-block; background: var(--uci-gold); color: var(--uci-dark); font-size: 0.85rem; font-weight: 700; letter-spacing: 1.8px; text-transform: uppercase; padding: 4px 14px; border-radius: 20px; margin-bottom: 12px; }
-    .hero-impact h1 { font-family: 'Merriweather', serif; font-size: clamp(1.5rem, 4vw, 2.4rem) !important; color: var(--white) !important; line-height: 1.25; margin-bottom: 14px; }
+    .hero-inner { position: relative; z-index: 2; width: min(100%, 1320px); margin: 0 auto; padding: 0 clamp(28px,5vw,70px); }
+    .hero-eyebrow { display: inline-block; background: linear-gradient(105deg,#ffe46b,var(--uci-gold)); color: var(--uci-dark); font-size: .9rem; font-weight: 700; letter-spacing: 1.4px; text-transform: uppercase; padding: 10px 34px 10px 18px; border-radius: 0; margin-bottom: 20px; clip-path: polygon(0 0,100% 0,calc(100% - 14px) 50%,100% 100%,0 100%); }
+    .hero-impact h1 { font-family: 'Merriweather', serif; font-size: clamp(1.5rem, 4vw, 2.4rem) !important; color: #fff !important; line-height: 1.25; margin-bottom: 14px; }
     .hero-impact h1 span { color: var(--uci-gold); }
-    .hero-impact p { color: rgba(255,255,255,0.88); font-size: 0.95rem; max-width: 660px; margin: 0 auto 24px; }
+    .hero-impact p { color: #fff; font-size: 1.08rem; max-width: 680px; margin: 0 0 14px; line-height: 1.6; }
+    .hero-impact .hero-invite strong { color: #ffdf60; }
+    .hero-impact p:last-of-type { margin-bottom: 24px; }
+    .hero-impact p a { color: #ffdf60; font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
+    .hero-impact p a:hover { color: #fff; }
+    @media(max-width: 800px) {
+      .hero-impact { min-height: 0; padding: 48px 0 48px; text-align: center; background-image: linear-gradient(rgba(4,33,68,.88),rgba(4,33,68,.9)),url('https://sites.uci.edu/cehdr/files/2026/12/giving-tuesday-hero.png'); background-position: 75% center; }
+      .hero-impact p { margin-left: auto; margin-right: auto; }
+    }
     .btn-primary { display: inline-block; background: var(--uci-gold); color: var(--uci-dark); font-weight: 700; font-size: 0.9rem; padding: 11px 32px; border-radius: 40px; text-decoration: none; letter-spacing: 0.5px; transition: transform 0.2s, box-shadow 0.2s; box-shadow: 0 4px 18px rgba(0,0,0,0.25); }
     .btn-primary:hover { transform: translateY(-2px); box-shadow: 0 8px 28px rgba(0,0,0,0.3); }
+    .hero-impact .hero-explore { display: inline-flex; align-items: center; gap: 10px; background: #006E73; color: #fff; border: 1px solid #4cc9c4; border-radius: 7px; box-shadow: 0 10px 26px rgba(0,0,0,.2); }
+    .hero-impact .hero-explore i { color: #fff; font-size: .85rem; }
+    .hero-impact .hero-explore:hover { background: #00585d; color: #fff; border-color: var(--uci-gold); }
 
     .stats-bar { background: var(--uci-dark); padding: 20px 30px; display: flex; justify-content: center; gap: 40px; flex-wrap: wrap; }
     .stat-item { text-align: center; }
@@ -115,9 +138,12 @@
     .step-list li { counter-increment: steps; display: flex; gap: 12px; margin-bottom: 16px; font-size: 0.85rem; color: var(--text-mid); align-items: flex-start; padding-left: 0 !important;}
     .step-list li::before { content: counter(steps) !important; position: relative !important; min-width: 28px; height: 28px; background: var(--uci-blue); color: white; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 0.75rem; font-weight: 700; flex-shrink: 0; margin-top: 2px; }
     .step-content { display: flex; flex-direction: column; gap: 10px; flex: 1; }
+    .donate-box .step-list > .online-gift-choice { margin-bottom: 16px !important; }
+    .donate-box .general-gift-note { display: block; margin: 0 !important; }
+    .donate-box .btn-general-gift { align-self: center; margin: 6px 0 0 !important; padding: 10px 20px; text-align: center; }
     .step-text { line-height: 1.6; }
-    .pills-row { display: flex; flex-wrap: wrap; gap: 8px; padding: 10px 14px; background: #F4F8FC; border-radius: 10px; border: 1px solid var(--border-light); }
-    .tag-pill { display: inline-flex; align-items: center; gap: 5px; font-size: 0.8rem; font-weight: 700; padding: 5px 12px; border-radius: 20px; white-space: nowrap; }
+    .pills-row { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; padding: 10px 14px; background: #F4F8FC; border-radius: 10px; border: 1px solid var(--border-light); }
+    .tag-pill { display: inline-flex; align-items: center; justify-content: center; gap: 5px; font-size: 0.8rem; font-weight: 700; padding: 5px 8px; border-radius: 20px; text-align: center; }
     .tag-pill.blue   { background: #E8F4FD; color: #0064A4; }
     .tag-pill.green  { background: #E8F8F1; color: #2E7D5E; }
     .tag-pill.teal   { background: #E6F4F2; color: #12786a; }
@@ -156,14 +182,21 @@
 
   <!-- <div class="top-bar">Center for Environmental Health Disparities Research &nbsp;|&nbsp; UC Irvine Joe C. Wen School of Population &amp; Public Health</div> -->
 
+  <section class="giving-tuesday-banner" aria-label="Make an Impact">
+    <a class="giving-tuesday-link" href="#give" aria-label="Research is an investment. Healthier communities are the return. Make an Impact.">
+      <img class="giving-tuesday-image" src="https://sites.uci.edu/cehdr/files/2026/12/new-banner-image.png" width="2172" height="799" alt="Research is an investment. Healthier communities are the return. Make an Impact.">
+      <span class="giving-tuesday-mobile" aria-hidden="true"><span class="giving-tuesday-mobile-title">Research is an investment. Healthier communities are the return.</span><span class="giving-tuesday-mobile-cta">Make an Impact <i class="fa-solid fa-chevron-right" aria-hidden="true"></i></span></span>
+    </a>
+  </section>
+
   <section class="hero-impact">
     <div class="hero-inner">
-      <div class="hero-eyebrow">Make a Difference Today</div>
-      <h1>Make an <span>Impact</span><br/>for Environmental Health Equity</h1>
-      <p>Support the Center for Environmental Health Disparities Research (CEHDR) 
-        <br> in transforming environmental health research and advancing equity 
-        <br> through THRIVE, RISE, CIRCLE, and IMPACT.</p>
-      <a href="#give" class="btn-primary">🎁 Give Today</a>
+      <h1>What does a <span>healthier community</span> look like to you?</h1>
+      <p>Clean air? Safe neighborhoods? Healthy longevity? Equitable access to resources? A voice in decisions that affect your health? At UC Irvine's CEHDR, these questions drive our community-shaped research.</p>
+      <p>This Giving Tuesday, help take science beyond the lab and into the communities where it matters most. Your support creates opportunities for students to learn alongside residents, strengthens local partnerships, and helps turn shared knowledge into action.</p>
+      <p>At our recent event, more than 100 community members and caregivers learned practical ways to prepare for emergencies. <a href="https://cehdr.publichealth.uci.edu/newsfeatures/events/">Explore the event</a>. Our talk shows, game shows, conversation cafes, data walks, and citizen panels also bring people into the research process. Learn more about our <a href="https://cehdr.publichealth.uci.edu/research/community-engagement/">community engagement</a>.</p>
+      <p class="hero-invite"><strong>Give. Share. Connect. Partner.</strong> However you choose to support CEHDR, you can make an impact for environmental health equity.</p>
+      <a href="#give" class="btn-primary hero-explore"><i class="fa-solid fa-link" aria-hidden="true"></i> Explore Ways to Give</a>
     </div>
   </section>
 
@@ -266,39 +299,35 @@
         <div class="donate-box">
           <h3>💻 Giving Online</h3>
           <ol class="step-list">
-            <li>
+            <li class="online-gift-choice">
               <div class="step-content">
-                <span class="step-text">Click the <strong>"Give Today"</strong> button to access the UCI donation portal.</span>
-              </div>
-            </li>
-            <li>
-              <div class="step-content">
-                <span class="step-text">Select the <strong>Joe C. Wen School of Population &amp; Public Health – Public Health Centers Fund</strong> as your giving area.</span>
-              </div>
-            </li>
-            <li>
-              <div class="step-content">
-                <span class="step-text">To direct your gift to a specific initiative, enter one of the following names in the <strong>"Comment"</strong> field:</span>
+                <span class="step-text">Select an initiative below to support.</span>
                 <div class="pills-row">
-                  <span class="tag-pill blue">🌱 CEHDR THRIVE</span>
-                  <span class="tag-pill green">🎓 CEHDR RISE</span>
-                  <span class="tag-pill teal">🤝 CEHDR CIRCLE</span>
-                  <span class="tag-pill purple">💡 CEHDR IMPACT</span>
+                  <a href="https://secure.give.uci.edu/donation/?COA1=014530&amp;COA2&amp;tfa_165=C-26-017255&amp;tfa_168=tfa_303&amp;tfa_236=tfa_324&amp;tfa_316=I%20want%20to%20support%20CEHDR%20THRIVE" target="_blank" rel="noopener" aria-description="Opens in a new tab" class="tag-pill blue">🌱 Give to CEHDR THRIVE <i class="fa-solid fa-arrow-up-right-from-square" style="font-size:.72rem" aria-hidden="true"></i></a>
+                  <a href="https://secure.give.uci.edu/donation/?COA1=014530&amp;COA2&amp;tfa_165=C-26-017255&amp;tfa_168=tfa_303&amp;tfa_236=tfa_324&amp;tfa_316=I%20want%20to%20support%20CEHDR%20RISE" target="_blank" rel="noopener" aria-description="Opens in a new tab" class="tag-pill green">🎓 Give to CEHDR RISE <i class="fa-solid fa-arrow-up-right-from-square" style="font-size:.72rem" aria-hidden="true"></i></a>
+                  <a href="https://secure.give.uci.edu/donation/?COA1=014530&amp;COA2&amp;tfa_165=C-26-017255&amp;tfa_168=tfa_303&amp;tfa_236=tfa_324&amp;tfa_316=I%20want%20to%20support%20CEHDR%20CIRCLE" target="_blank" rel="noopener" aria-description="Opens in a new tab" class="tag-pill teal">🤝 Give to CEHDR CIRCLE <i class="fa-solid fa-arrow-up-right-from-square" style="font-size:.72rem" aria-hidden="true"></i></a>
+                  <a href="https://secure.give.uci.edu/donation/?COA1=014530&amp;COA2&amp;tfa_165=C-26-017255&amp;tfa_168=tfa_303&amp;tfa_236=tfa_324&amp;tfa_316=I%20want%20to%20support%20CEHDR%20IMPACT" target="_blank" rel="noopener" aria-description="Opens in a new tab" class="tag-pill purple">💡 Give to CEHDR IMPACT <i class="fa-solid fa-arrow-up-right-from-square" style="font-size:.72rem" aria-hidden="true"></i></a>
                 </div>
+                <span class="step-text general-gift-note">Or, for general support, select <strong>Give to CEHDR</strong>.</span>
+                <a href="https://secure.give.uci.edu/donation/?COA1=014530&amp;COA2&amp;tfa_165=C-26-017255&amp;tfa_168=tfa_303&amp;tfa_236=tfa_324" target="_blank" rel="noopener" class="btn-primary btn-general-gift">🎁 Give to CEHDR</a>
               </div>
             </li>
             <li>
               <div class="step-content">
-                <span class="step-text">Optionally, honor someone special using the <strong>"Honor / Memory / Support of Someone"</strong> field.</span>
+                <span class="step-text">Enter your gift amount and personal details in the UCI Giving form.</span>
               </div>
             </li>
             <li>
               <div class="step-content">
-                <span class="step-text">Complete your gift — and thank you for your generosity!</span>
+                <span class="step-text">If you’d like to honor someone, use the <strong>“Honor / Memory / Support of Someone”</strong> field.</span>
+              </div>
+            </li>
+            <li>
+              <div class="step-content">
+                <span class="step-text">Complete your gift. Thank you for your generosity!</span>
               </div>
             </li>
           </ol>
-          <a href="https://secure.give.uci.edu/donation/?COA1=014530&COA2&tfa_165=C-26-017255" target="_blank" class="btn-primary" style="display:block; text-align:center; margin-top:8px;">🎁 Give Today</a>
         </div>
         <div class="check-box">
           <h3>✉️ Giving by Check</h3>
@@ -328,7 +357,7 @@
   <section class="cta-strip">
     <h2>Together, We Create Lasting Change</h2>
     <p>Donate to CEHDR to turn groundbreaking environmental health research into real-world solutions that benefit all communities.</p>
-    <a href="https://secure.give.uci.edu/donation/?COA1=014530&COA2&tfa_165=C-26-017255" target="_blank" class="btn-primary">🎁 Give Today</a>
+    <a href="https://secure.give.uci.edu/donation/?COA1=014530&amp;COA2&amp;tfa_165=C-26-017255&amp;tfa_168=tfa_303&amp;tfa_236=tfa_324" target="_blank" rel="noopener" class="btn-primary">🎁 Give Today</a>
     <a href="https://sites.uci.edu/cehdr/about/contact/" target="_blank" class="btn-secondary">Contact Us</a>
   </section>
 

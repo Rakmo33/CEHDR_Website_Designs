@@ -435,9 +435,49 @@ h3:not(.h):not([class*=is-style-h-])+p {
   .cehdr-home *,.cehdr-home *::before,.cehdr-home *::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}
   .cehdr-home .fade-up,.cehdr-home .fade-left,.cehdr-home .fade-right{opacity:1!important;transform:none!important}
 }
+/* Giving Tuesday announcement */
+.cehdr-home .giving-tuesday-banner {
+  background:#ffd22a;
+}
+.cehdr-home .giving-tuesday-link,
+.cehdr-home .giving-tuesday-image {
+  display:block; width:100%;
+}
+.cehdr-home .giving-tuesday-image {
+  height:clamp(115px,9.5vw,205px);
+  object-fit:cover;
+  object-position:center;
+}
+.cehdr-home .giving-tuesday-mobile { display:none; }
+@media (max-width:700px) {
+  .cehdr-home .giving-tuesday-image { display:none; }
+  .cehdr-home .giving-tuesday-mobile {
+    display:block; padding:18px 22px 20px;
+    color:var(--navy); text-align:center;
+    background:radial-gradient(ellipse at 18% 0%,#fff4b8,transparent 56%),linear-gradient(115deg,#ffe46b,#ffd22a 58%,#ffbf20);
+  }
+  .cehdr-home .giving-tuesday-mobile span { display:block; }
+  .cehdr-home .giving-tuesday-mobile-date { width:max-content; margin:0 auto; padding:6px 22px; background:var(--navy); border:2px solid #f9d36b; clip-path:polygon(0 0,100% 0,calc(100% - 12px) 50%,100% 100%,0 100%,12px 50%); color:#fff; font-size:.72rem; font-weight:800; letter-spacing:.08em; line-height:1.4; }
+  .cehdr-home .giving-tuesday-mobile-date em { color:#ffe6a1; font-style:normal; }
+  .cehdr-home .giving-tuesday-mobile-title { margin:7px auto 4px; font:900 1.5rem/1.2 'Arial Black',Arial,sans-serif; }
+  .cehdr-home .giving-tuesday-mobile-copy { font-size:.78rem; line-height:1.4; }
+  .cehdr-home .giving-tuesday-mobile-cta { width:max-content; margin:12px auto 0; padding:8px 18px; background:linear-gradient(165deg,#2a9fa1 0%,#006e73 46%,#00575e 100%); border:2px solid #f9d36b; border-radius:7px; color:#fff; font-size:.9rem; font-weight:800; }
+}
+.cehdr-home .giving-tuesday-link:focus-visible {
+  outline:3px solid var(--navy)!important;
+  outline-offset:-6px!important;
+}
+
 </style>
 
 <div class="cehdr-home">
+
+  <section class="giving-tuesday-banner" aria-label="Make an Impact">
+    <a class="giving-tuesday-link" href="https://cehdr.publichealth.uci.edu/supportcehdr/" aria-label="Research is an investment. Healthier communities are the return. Make an Impact.">
+      <img class="giving-tuesday-image" src="https://sites.uci.edu/cehdr/files/2026/12/new-banner-image.png" width="2172" height="799" alt="Research is an investment. Healthier communities are the return. Make an Impact.">
+      <span class="giving-tuesday-mobile" aria-hidden="true"><span class="giving-tuesday-mobile-title">Research is an investment. Healthier communities are the return.</span><span class="giving-tuesday-mobile-cta">Make an Impact <i class="fa-solid fa-chevron-right" aria-hidden="true"></i></span></span>
+    </a>
+  </section>
 
   <header class="hero">
     <div class="hero-right" id="heroSlideshow">
@@ -587,7 +627,7 @@ h3:not(.h):not([class*=is-style-h-])+p {
             <div class="tl-img" style="background-image:url('https://sites.uci.edu/cehdr/files/2026/06/Research-Area-5.png')"></div>
             <div class="tl-body">
               <h3 class="tl-title">Well-Being</h3>
-              <p class="tl-desc">Investigating brain health, healthy aging, sleep, and stress — the conditions that help communities thrive.</p>
+              <p class="tl-desc">Investigating brain health, healthy longevity, sleep, and stress — the conditions that help communities thrive.</p>
               <a class="tl-link" href="https://cehdr.publichealth.uci.edu/research/#well-being">Learn More <i class="fa-solid fa-arrow-right"></i></a>
             </div>
           </div>
@@ -654,9 +694,9 @@ h3:not(.h):not([class*=is-style-h-])+p {
       </div>
       <div class="carousel-wrap">
         <div class="carousel-track" id="carousel">
-          <div class="news-card"><img class="nc-img" src="https://sites.uci.edu/cehdr/files/2026/06/image.png" alt="" loading="lazy"><div class="nc-body"><div class="nc-source">Verywell Health</div><div class="nc-date">June 8, 2026</div><span class="nc-tag"><i class="fa-solid fa-person-cane"></i> Healthy Aging</span><a class="nc-title" href="https://www.verywellhealth.com/sleeping-hours-and-aging-11978844">Research Shows Sleeping 6.4 to 7.8 Hours a Night May Help Slow Aging</a><p class="nc-quote">“Sleeping between 6.4 and 7.8 hours per night was associated with the slowest rates of biological aging across multiple organ systems.”</p><a class="nc-link" href="https://www.verywellhealth.com/sleeping-hours-and-aging-11978844">Read More <i class="fa-solid fa-arrow-right"></i></a></div></div>
+          <div class="news-card"><img class="nc-img" src="https://sites.uci.edu/cehdr/files/2026/06/image.png" alt="" loading="lazy"><div class="nc-body"><div class="nc-source">Verywell Health</div><div class="nc-date">June 8, 2026</div><span class="nc-tag"><i class="fa-solid fa-person-cane"></i> Healthy Longevity</span><a class="nc-title" href="https://www.verywellhealth.com/sleeping-hours-and-aging-11978844">Research Shows Sleeping 6.4 to 7.8 Hours a Night May Help Slow Aging</a><p class="nc-quote">“Sleeping between 6.4 and 7.8 hours per night was associated with the slowest rates of biological aging across multiple organ systems.”</p><a class="nc-link" href="https://www.verywellhealth.com/sleeping-hours-and-aging-11978844">Read More <i class="fa-solid fa-arrow-right"></i></a></div></div>
           <div class="news-card"><img class="nc-img" src="https://publichealth.uci.edu/files/2026/03/2026-03-20_Lincoln-PacLife.png" alt="" loading="lazy"><div class="nc-body"><div class="nc-source">UCI Public Health</div><div class="nc-date">March 30, 2026</div><span class="nc-tag"><i class="fa-solid fa-scale-balanced"></i> Aging &amp; Equity</span><a class="nc-title" href="https://publichealth.uci.edu/2026/03/30/paclife-foundation-invests-in-healthy-aging-environmental-equity-at-wen-public-health/">PacLife Foundation invests in healthy aging &amp; environmental equity at Wen Public Health</a><p class="nc-quote">"Through CEHDR CIRCLE, we are building sustainable, community-centered approaches to resilience."</p><a class="nc-link" href="https://publichealth.uci.edu/2026/03/30/paclife-foundation-invests-in-healthy-aging-environmental-equity-at-wen-public-health/">Read More <i class="fa-solid fa-arrow-right"></i></a></div></div>
-          <div class="news-card"><img class="nc-img" src="https://sites.uci.edu/cehdr/files/2023/09/kl-1.png" alt="" loading="lazy"><div class="nc-body"><div class="nc-source">The Healthy</div><div class="nc-date">March 14, 2026</div><span class="nc-tag"><i class="fa-solid fa-person-cane"></i> Healthy Aging</span><a class="nc-title" href="https://www.thehealthy.com/aging/overlooked-signs-of-declining-health-aging-experts/">These Are the 4 Most Overlooked Signs of Declining Health, According to Aging Experts</a><p class="nc-quote">"Early detection of health changes in older adults is vital for maintaining independence."</p><a class="nc-link" href="https://www.thehealthy.com/aging/overlooked-signs-of-declining-health-aging-experts/">Read More <i class="fa-solid fa-arrow-right"></i></a></div></div>
+          <div class="news-card"><img class="nc-img" src="https://sites.uci.edu/cehdr/files/2023/09/kl-1.png" alt="" loading="lazy"><div class="nc-body"><div class="nc-source">The Healthy</div><div class="nc-date">March 14, 2026</div><span class="nc-tag"><i class="fa-solid fa-person-cane"></i> Healthy Longevity</span><a class="nc-title" href="https://www.thehealthy.com/aging/overlooked-signs-of-declining-health-aging-experts/">These Are the 4 Most Overlooked Signs of Declining Health, According to Aging Experts</a><p class="nc-quote">"Early detection of health changes in older adults is vital for maintaining independence."</p><a class="nc-link" href="https://www.thehealthy.com/aging/overlooked-signs-of-declining-health-aging-experts/">Read More <i class="fa-solid fa-arrow-right"></i></a></div></div>
           <div class="news-card"><img class="nc-img" src="https://sites.uci.edu/cehdr/files/2025/03/ddls-april-25.png" alt="" loading="lazy"><div class="nc-body"><div class="nc-source">Voice of OC</div><div class="nc-date">August 4, 2025</div><span class="nc-tag"><i class="fa-solid fa-earth-americas"></i> Environmental Justice</span><a class="nc-title" href="https://voiceofoc.org/2025/08/concrete-divide-north-orange-county-falls-short-on-parks/">Concrete Divide: North Orange County Falls Short on Parks</a><p class="nc-quote">"A stark 'concrete divide' has left many North and Central OC communities falling below state health standards."</p><a class="nc-link" href="https://voiceofoc.org/2025/08/concrete-divide-north-orange-county-falls-short-on-parks/">Read More <i class="fa-solid fa-arrow-right"></i></a></div></div>
           <div class="news-card"><img class="nc-img" src="https://sites.uci.edu/cehdr/files/2023/05/Caregiver-b7e1043bb4472bda.png" alt="" loading="lazy"><div class="nc-body"><div class="nc-source">U.S. News &amp; World Report</div><div class="nc-date">February 13, 2025</div><span class="nc-tag"><i class="fa-solid fa-hands-holding-heart"></i> Caregiving</span><a class="nc-title" href="https://health.usnews.com/senior-care/articles/best-caregiver-support-groups">Best Caregiver Support Groups</a><p class="nc-quote">"Caregiver support groups provide a vital 'village' of emotional relief and practical advice."</p><a class="nc-link" href="https://health.usnews.com/senior-care/articles/best-caregiver-support-groups">Read More <i class="fa-solid fa-arrow-right"></i></a></div></div>
           <div class="news-card"><img class="nc-img" src="https://sites.uci.edu/cehdr/files/2026/06/Karen-students-AAAE-partners-INCLUDE-IN-SLIDE-SHOW-scaled-1-e1781709900371.png" alt="" loading="lazy"><div class="nc-body"><div class="nc-source">Precinct Reporter News</div><div class="nc-date">November 13, 2024</div><span class="nc-tag"><i class="fa-solid fa-brain"></i> Brain Health</span><a class="nc-title" href="https://precinctreporter.com/2023/10/05/oc-racism-bad-for-brain-health/">OC Racism: Bad for Brain Health</a><p class="nc-quote">"A 60-year-old Black person may biologically be 67 years old — just because of exposure to social stressors."</p><a class="nc-link" href="https://precinctreporter.com/2023/10/05/oc-racism-bad-for-brain-health/">Read More <i class="fa-solid fa-arrow-right"></i></a></div></div>
