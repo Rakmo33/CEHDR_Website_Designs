@@ -1,0 +1,32 @@
+Use case: infographic-diagram / edit. Create ONE revised finished landscape 3:2 flipbook PAGE IMAGE, not PDF, HTML, slide mockup or book photograph.
+Image 1 is the current Page 7. Keep its mature lively cream/navy/peacock-teal/gold palette, typography family, disaster-themed upper-right header, crisp chart style. Image 2 is the exact footer artwork to preserve: flame/smoke, rain/water ripples, cracked earth and seismic line, teal/navy band and gold trim, radio, exact CEHDR backpack, water bottle, flashlight, papers and clipboard, same arrangement and relative sizes. ONLY REMOVE its WAVY OUTER OUTLINE/BOUNDARY and make the footer a straight horizontal rectangular band. Do not remove, reorder or reinterpret any footer objects. Straight outer edge; retain the artwork within. Change footer text to the closing line specified below. No circular page-number badge, no body icons, no circles. A small plain '07' is enough.
+
+PRIMARY EDIT: Make the two chart groups smaller and more compact, leaving room for a complete narrative paragraph and a strong 73% takeaway. Keep all twelve bars and numeric labels readable and accurate; each bar proportional to a common 0-100 scale. Generous negative space, precise alignment, attractive confident editorial typography. Text should be large enough to read at full page. No decorative clipart in body. No people images needed. Clean rounded-rectangle chart panels with modest radius are allowed; NO wavy/blob/oval panel outlines. Do not split the paragraph into scattered blocks. Keep paragraph and main takeaway together above/beside charts. Aim for roughly upper one-third headline/story and takeaway, middle compact charts, bottom exact shared footer.
+
+EXACT COPY:
+Masthead: 'UC Irvine · CEHDR'
+Headline: 'You Told Us What Matters. We’re Listening.'
+Paragraph: 'Community feedback extended beyond the event itself. Participants identified healthcare access, extreme heat, wildfires and smoke, food and nutrition security, drought, and neighborhood conditions among issues shaping health and preparedness.'
+Prominent takeaway: '73% ranked healthcare access among their top priorities.'
+Chart caption: 'Share of respondents placing each issue among their top three.'
+
+CHART 1 heading 'Environment & health'
+'Extreme heat' 64%
+'Wildfires and smoke' 64%
+'Drought' 64%
+'Poor water quality' 55%
+'Severe weather and flooding' 36%
+'Air pollution' 18%
+
+CHART 2 heading 'Everyday conditions & health'
+'Access to healthcare' 73%
+'Food and nutrition security' 64%
+'Jobs and income' 55%
+'Health and mental health' 55%
+'Housing and housing instability' 36%
+'Racial discrimination / inequality' 18%
+
+Small legible source note: 'Source: Community Environmental Health Priorities Survey. Results reflect survey respondents, not the wider community. Percentages are rounded.'
+Footer closing line: 'Community voice will continue to help guide CEHDR’s next steps.'
+
+Do not omit words from the paragraph or alter any percentages. Do not add statistics, rank numbers, icons, promises, or extra captions. DO NOT SHOW SAMPLE SIZE, no n=11, no 11 participants anywhere. No private communication preference data. Preserve cream whitespace and elegant exciting design. No em dashes. ONE final flat page image.

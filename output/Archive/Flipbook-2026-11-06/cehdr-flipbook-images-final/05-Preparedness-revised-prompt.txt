@@ -1,0 +1,19 @@
+Use case: ads-marketing / compositing. Create ONE finished LANDSCAPE 3:2 flipbook PAGE 5, as a directly generated graphic design IMAGE, no PDF, HTML, browser interface, physical book mockup or multi-page sheet.
+
+REFERENCE ROLES:
+Image 1 current page5, approved palette/header/type STYLE ONLY. Rebuild its body content; remove its three generic tips.
+Image 2 exact footer artwork. Keep EVERY illustrated object and its placement/proportions: flame and smoke, rain and water, cracked earth and seismic line, teal/navy band and gold trim, radio, navy CEHDR backpack, turquoise water bottle, yellow flashlight, papers and clipboard. CHANGE ONLY THE OUTER FOOTER BOUNDARY to a clean STRAIGHT HORIZONTAL band with a straight gold top edge, no wavy silhouette, no wavy top or bottom boundary. Internal water ripples may remain because they are part of artwork. All objects stay intact and visible, no omissions or reimagining. Use the footer tagline given below rather than the reference's old tagline.
+Image 3 actual kit-demonstration photograph. Use it as the main real event photo. Keep the actual people, their real faces, identity, clothing, posture and expression. Do not repaint, invent, merge or generate people. Do not label anyone by name.
+Image 4 original source montage of REAL event photos. Use ONLY two authentic small photo crops: the outdoor community resource fair at middle-right and the smiling resource-table interaction at bottom-right. Do not copy the central title or other parts of this montage. Do not invent new scenes or new people.
+
+DESIGN: Warm cream/ivory background, confident deep UCI navy, rich peacock teal, luminous golden yellow and restrained burnt orange only in disaster illustrations. Match Image1's mature yet exciting community magazine quality. Clean humanist sans body and expressive editorial headline. Keep approved upper-right disaster illustration header with wildfire, flood/rain, seismic cracked-earth, heat motif. No irrelevant landscape/mountains/trees/flowers. Photos in CLEAN ROUNDED RECTANGLES with a modest corner radius, not blobs, arches, circles, ovals or weird cutouts. NO CIRCLES anywhere in page body, NO ICONS or decorative badges. A large demonstration photo plus two smaller source-montage photo crops in a thoughtful aligned photo group, with exact paragraph and quote CLOSE together in a strong coherent reading block. Generous cream whitespace, excellent legibility, not crowded and not rigid corporate slide. Photo group can occupy left 55%, paragraph and pull quote right 40%. Make room for the complete exact paragraph, do not omit words. Do not repeat the three generic tips from Image1.
+
+EXACT TEXT:
+Masthead: 'UC Irvine · CEHDR'
+Headline: 'Preparedness Became Personal.'
+Body: 'Attendees did not leave with information alone. They received practical tools to begin preparing at home, including starter preparedness kits, guidance for personalizing supplies, emergency-alert information, caregiver resources, and tools for protecting important medical information.'
+Pull quote: 'A kit is a start. A plan makes it personal.'
+Footer tagline: 'Small steps. Personal plans. Greater readiness.'
+Page number: '05'
+
+Do not attribute the pull quote to a participant or speaker. Do not add descriptions, counts, speech bubbles, pictogram icons, additional facts or duplicate text. Do not copy Image1's generic tips. Only supplied actual humans via photographic compositing; no generated people. No QR codes. Text must be exact and easily readable. Footer must retain all exact source items but use a straight horizontal outer boundary. ONE 3:2 flat page image.

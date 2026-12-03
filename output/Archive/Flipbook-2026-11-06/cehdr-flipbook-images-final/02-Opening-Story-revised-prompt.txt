@@ -1,0 +1,17 @@
+Use case: compositing. Create ONE finished landscape 3:2 community-facing flipbook page IMAGE, a redesigned Page 2. Not PDF, HTML, presentation template or physical mockup.
+INPUTS: Image 1 is the CURRENT PAGE 2 to revise. Image 2 is the APPROVED STYLE MASTER for exact cream/navy/peacock-teal/golden-yellow palette, mature vibrant typography and restrained disaster-themed corner/footer graphics. Image 3 is an ACTUAL candid event photograph for this page; use this authentic photographic scene, not the photographs in Image 1 or Image 2. Preserve original people, faces, skin tones, clothing and expressions as photographic inserts, do not invent or repaint human subjects. Do not label any people by name.
+
+COMPOSITION PRIORITY: The introductory explanation, central question, and closing explanation MUST be grouped closely as ONE continuous coherent reading block, in that exact sequence. No photo splitting the paragraph from its question, no question far across the page, no scattered disconnected text islands. A strong large rounded-RECTANGLE real photograph from Image 3 on the LEFT 40-42 percent; a compact coherent text block on RIGHT 52-55 percent, with comfortable gutter. Full-width headline above this paired photo/story area if needed. Typography should feel editorial, welcoming and sophisticated. Keep ample negative space without making type too small. The question is the focal point within the text column, possibly teal/navy with a short gold underline, but not an enormous disconnected bubble. Rounded RECTANGLE photo frame with modest radius only, no ovals, blobs, irregular waves, arches or shape masks. Use only ONE main photograph, not a repeated collage. Do not add icons or badges in page body.
+
+EXACT COPY: ALL WORDS AND PUNCTUATION MUST BE PRESENT. NO PARAPHRASING, NO OMISSIONS:
+Masthead: "UC Irvine · CEHDR"
+Headline: "One Day. One Community. One Important Question."
+Introductory paragraph: "On October 10, CEHDR brought older adults, caregivers, families, students, researchers, and community partners together to talk about something that affects all of us:"
+Immediately below that paragraph, the question: "How do we prepare before an emergency happens?"
+Immediately below question, closing explanation: "The conversation connected healthy longevity, brain health, caregiving, and preparedness with practical tools people could take home and use."
+Footer: "Connection is part of preparedness."
+Small page number: "02"
+Do not add any other text, quotes, names, numbers, labels or captions.
+
+HEADER AND FOOTER: Preserve the approved upper-right disaster motif palette and paper-cut flame/smoke/water/rain/cracked-earth/heat details from style master, modest framing not giant graphics. Make footer a CLEAN STRAIGHT HORIZONTAL teal/navy band with restrained thin gold edge, NOT a large wavy ribbon. Disaster details may sit at the far lower-left and SMALL realistic preparedness supplies may sit at far lower-right, but neither may crowd the text/photo. No trees, mountains, flowers, scenic landscapes, decorative people or generic pictogram icon badges. Avoid oversized decorative kit. Keep rich approved colors while mature and airy.
+OUTPUT: one flat finished Page 2 image, landscape3:2, crisp readable accurate text.

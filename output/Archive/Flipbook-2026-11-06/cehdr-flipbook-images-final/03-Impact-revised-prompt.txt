@@ -1,0 +1,28 @@
+Use case: infographic-diagram / compositing.
+Generate ONE finished landscape 3:2 community flipbook impact page as a high quality IMAGE. Not PDF, HTML, presentation slide, dashboard, photographed book or mockup. IMAGE 1 is the APPROVED STYLE REFERENCE ONLY. Match its mature exciting warm cream, deep UCI navy, rich peacock teal and golden yellow palette, expressive editorial headline, readable sans-serif labels, gold underline accent, subtle paper texture and restrained wildfire/flood/rain/seismic/heat graphic motifs in upper-right header and footer. NO mountains, landscapes, flowers, trees or unrelated scenery. FOOTER CHANGE: use a straight clean horizontal navy/teal band with gold rule, NOT the large wavy swoosh. Relevant disaster motif may be cropped tightly at its far left, but make footer mostly straight.
+
+PAGE 3 THEME: impact at a glance. Exact words/numbers below are approved by user and MUST NOT be changed, audited, reinterpreted or replaced with category percentages.
+
+TEXT, verbatim:
+Masthead: 'UC Irvine · CEHDR'
+Headline: 'The Community Showed Up.'
+Six metrics, in this order, each printed EXACTLY ONCE:
+'115 documented check-ins'
+'139 Eventbrite registrations'
+'79 completed evaluations'
+'200 preparedness kits procured'
+'8 community resource partners'
+'10+ UCI students engaged'
+Footer caption verbatim: 'Different measures reflect different tracking sources; attendance figures are based on CEHDR’s reconciled event records.'
+Small page number: '03'
+No extra body text, slogans, counts, caveats or claims.
+
+DESIGN: elegant photo-accompanied metrics rather than paragraphs or graphs. Six metric groups in a carefully spaced 3-column x 2-row editorial composition, large bold navy/teal/gold numbers with compact readable labels immediately beside/below, and a SMALL relevant actual event photograph near EACH metric. Give photos enough size to be recognizable but keep NUMBERS dominant. Avoid six giant identical corporate boxes. Use generous cream whitespace, subtle narrow gold separators and coherent alignment. Can have softly toned teal/navy emphasis in one or two group backing areas. No icon badges, pictograms, clipart, clipboards invented as data, bar charts or percentage charts.
+
+PHOTO INSERT ROLES:
+IMAGE 2 actual CEHDR emergency kit flatlay. Use a small real-photo crop beside '200 preparedness kits procured'; preserve exact real backpack and contents, no generic replacement.
+IMAGE 3 actual volunteer group. Use a small wide real group photo beside '10+ UCI students engaged'; preserve all real people, do not invent members or change their identities; no unflattering crops.
+IMAGE 4 actual resource-fair representative working at a table with paperwork. Use actual wide photo beside '8 community resource partners' and, if needed for '79 completed evaluations', a different SMALL close crop of just the existing pen/paper/table area, without fabricating evaluation contents, writing or new people. The image is an event moment, not a supposed facsimile of a completed survey.
+IMAGE 5 actual volunteer interacting with a visitor. Use small actual photo crop near '115 documented check-ins' and a different detail crop near '139 Eventbrite registrations', without inventing a new scene or claiming any specific action in photo captions. Reusing a source with distinct restrained crops is acceptable for this page.
+
+All PEOPLE must come ONLY from actual supplied photos, preserve original faces, bodies, clothing, skin tones, expressions and context. DO NOT generate, repaint or morph people. Do not copy people from style-reference thumbnails. Every photograph in a CLEAN ROUNDED RECTANGLE with modest radius, no ovals/arches/blobs/wavy or irregular masks. No clipart images. No new logos or altered facts. No QR codes. No arrows, badges or cartoon-style icon graphics. Prioritize exact spelling/numerals and readable footer caption, which may wrap into two lines inside straight footer. One beautiful balanced image page only.

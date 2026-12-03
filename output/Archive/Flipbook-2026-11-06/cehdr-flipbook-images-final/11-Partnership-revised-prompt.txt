@@ -1,0 +1,25 @@
+Use case: ads-marketing / compositing. Generate ONE finished landscape 3:2 flipbook page IMAGE for Page 11, donor-facing sponsor recognition. Direct graphic design image, not PDF, HTML, PowerPoint slide, webpage, or photographed book.
+Reference roles: IMAGE 1 current Page11 is an EDIT TARGET for style/layout reference only. ALL LOGOS IN IMAGE 1 MUST BE REMOVED and NOT REGENERATED. IMAGE 2 is the approved color/type/design style master; do not copy its resource content or its logos. IMAGE 3 is the exact shared FOOTER ARTWORK to retain in its same relative composition, positioning and object proportions, but change wavy outer band boundaries into STRAIGHT horizontal edges. Keep artwork items unchanged: disaster motif at far left, teal/navy band, backpack/radio/flashlight/bottle/documents at right, thin gold edge; do not redesign, add or rearrange footer objects. Footer wording changes as specified below. Keep existing backpack as supplied artwork, do not invent or restyle logos on it.
+User's absolute requirement: DO NOT GENERATE ANY LOGOS, LOGOTYPES, EMBLEMS, BRANDMARKS OR ORGANIZATION ICONS. ALL nine logo areas in the page BODY must be left completely BLANK warm-cream/white, so original logos can be inserted manually later in Canva. No fake marks, initials, ghosted emblems, placeholders reading LOGO, camera icons, checkerboards, decorative initials or trademarks. Organization names may appear ONLY as ordinary plain-text labels BELOW blank spaces, in the same neutral humanist font, not styled to imitate a brand. Masthead 'UC Irvine · CEHDR' must be plain typed text, not brand logo artwork.
+
+Exact required wording, no omissions or paraphrases:
+Masthead: 'UC Irvine · CEHDR'
+Headline: 'Partnership Turned an Idea Into Community Impact.'
+Paragraph: 'This work was made possible through funding, collaboration, student engagement, community trust, and shared commitment to healthier, more prepared communities.'
+First group heading: 'With support from:'
+Five labels, each below its own empty logo area:
+'Pacific Life Foundation'
+'Kaiser Permanente'
+'UCI Office of Inclusive Excellence'
+'4imprint'
+'UCI Health Affairs IPEP Collaborative'
+Second group heading: 'Community and UCI collaborators:'
+Four labels, each below its own empty logo area:
+'AAAE'
+'Joe C. Wen School'
+'UCI School of Pharmacy & Pharmaceutical Sciences'
+'participating community partners'
+Footer: 'Together, we made room for community.'
+Page number '11'.
+
+Composition: elegant welcoming editorial page, readable headline across top with a small gold underline, exact paragraph immediately beneath in a compact coherent reading block. Below, two well-separated clearly titled sponsor groups. First group gallery of FIVE blank, lightly outlined or subtly shadowed rounded-rectangle cream logo areas with plain text labels beneath; second group FOUR blank areas with labels beneath. A clean aligned 5-across then 4-across gallery can work if labels wrap neatly and all have enough actual blank insert space. Do not make blank insert spaces tiny. Plenty of white/cream space, no crowded corporate report. Keep approved warm ivory, rich peacock teal, deep UCI navy and golden yellow; small burnt-orange in disaster details only. Mature vibrant color balance, no irrelevant flowers/trees/mountains. No body icons or giant circular badges. No people. Upper-right disaster-themed graphic header may remain tasteful and compact. Footer has clean STRAIGHT horizontal boundary, not a wave; all supplied footer artwork items and relative proportions retained. No extra logos anywhere. No extra unrequested facts or supporter tiers. ONE finished landscape page, text crisp and legible.

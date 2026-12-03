@@ -1,0 +1,10 @@
+Revise PAGE10 ONLY, directly as a finished landscape3:2 image. Image1 is the existing approved design family, image2 exact sharedfooterreference, image3 ACTUAL programbookletcover toreplace the invented EventProgramcover. Preserve6image-ledresourcetiles, mature cream/navy/teal/gold palette, disasterheader, humanistsans labels/editorialheadline, generouswhitespace andcleanroundedrectangularframes. NO irregular photomasks, nocircles/badges except plaintriangularvideoplayindicator withoutcircle. NOQRCODES. Do notcreateanynewlogosorpeople.
+EXACT headline 'The Event Ended. The Preparation Shouldn’t.'
+Mastheadplaintext 'UC Irvine · CEHDR'. Allsixresourcesremain:
+'WATCH the Community Forum' / 'Revisit the conversation.' useexistingactualeventphotothumbnail.
+'PERSONALIZE your preparedness kit' / 'Make your kit work for your household.' useexistingactualkitphotothumbnail. Clearlyseparatefromforumrecording.
+'PREPARE your phone for emergencies' / 'Small steps for a safer tomorrow.' Preserveexistingactualphoneguidecoverthumb.
+'DOWNLOAD the caregiver resource guide' / 'Find local support for caregivers and families.' REMOVEinventedcaregiverbookcover and leave a CLEANBLANK uprightrectangularcoverplaceholder, no newcovertext/graphics/logos insideplaceholder; userwilladdactualcoverinCanva.
+'Preparedness Kit Guide' / 'Keep the essentials close.' action 'OPEN GUIDE', preserveactualkitguidecoverthumbnail.
+'REVISIT the program booklet' / 'Meet the speakers and revisit the day.' ReplaceinventedcoverwithACTUALsourceImage3, unchangedasflatthumbnail. Donotextract/generatenewpeoplefromit.
+Footer EXACTARTWORKImage2: retainALLobjects/fire-smoke/rain-water/crackedearthseismic/tealnavybandgoldtrim/radio/CEHDRbackpack/waterbottle/flashlight/papersclipboard positionsproportions. ONLYreplacewavyouterboundarieswithSTRAIGHThorizontalupper/loweredges, NOwavecurvedsilhouette. Footertagline 'Keep learning. Keep planning. Stay connected.' Page10asplaintextnotcirclebadge. Keepallresourceactionsreadable andactualthumbnails, no fantasypublicationcovers. No additionalcopyorstatistics. Outputonepageonly.

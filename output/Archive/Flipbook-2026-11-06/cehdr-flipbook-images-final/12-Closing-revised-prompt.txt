@@ -1,0 +1,21 @@
+Use case: ads-marketing / compositing.
+Create ONE finished 3:2 landscape community flipbook CLOSING PAGE as a generated graphic design IMAGE, not HTML/PDF, not a physical book mockup.
+IMAGE 1: existing closing page for approved palette, headline type style, and upper-right disaster graphic header. Replace its BODY completely as directed below.
+IMAGE 2: authoritative FOOTER ART reference. Retain ALL its visual items in the SAME left-right positions and relative proportions: flame/smoke at far left, teal rain/water ripples immediately right, cracked-earth/seismic accent lower left, navy/teal center strip with gold edging, radio, flashlight, CEHDR backpack, water bottle and documents on right. ONLY change the wavy outer boundaries into CLEAN STRAIGHT HORIZONTAL boundaries. No scallops, waves or diagonal footer outline. Footer remains relevant preparedness/disaster artwork, not a landscape. Replace its old text with exact closing action line below. Retain its illustration objects, do not invent new ones or logos.
+IMAGE 3: the ORIGINAL authentic four-person event organizing-team/community photo. Use it as ONE LARGE warm photographic image, ideally left portion of body, keeping ALL FOUR real people fully visible with original identity, expressions, skin tones, clothing and context. Preserve original photography, do not repaint faces, generate extra people, change faces, remove people or use the inaccurate woman-in-blue inset from Image1. No additional photos needed. Frame is a clean rounded RECTANGLE, no circles/ovals/blobs/arches.
+PALETTE: warm ivory/cream ground, deep UC Irvine navy, rich peacock teal, golden yellow and restrained burnt-orange disaster accents. Same mature, inviting editorial family as Image1. Generous whitespace, coherent clean composition, beautiful large headline, clear readable compact paragraph and contact block. No icon badges or body clipart. No generated logos; plaintext masthead only, user adds original institutional logos separately. Do not introduce new marks.
+
+ALL WORDING EXACTLY AS FOLLOWS, no paraphrase, no missing words, no extra slogans:
+Masthead: 'UC Irvine · CEHDR'
+Headline: 'Prepared Today. Stronger Tomorrow.'
+Body paragraph:
+'The event was one day, but preparedness, caregiving, and healthy longevity are ongoing community needs. CEHDR will continue translating research into practical education, strengthening community partnerships, engaging students, and developing new opportunities for families and professionals to learn together.'
+Action line:
+'Stay connected. Share the resources. Check on someone you care about. Keep preparing.'
+Contact information:
+'cehdr@uci.edu'
+'(949) 824-8408'
+'cehdr.publichealth.uci.edu'
+Page number: '12'
+
+Layout can put large photo on left and the full paragraph/contacts together on right, with contact details clearly grouped below paragraph, or place paragraph above a large wide photo if this affords readability. Make photo the human anchor, not logos. Body copy readable without excessively small text. The action line belongs in the straight center footer strip and may wrap elegantly into two lines, leaving the right preparedness-object still life unobscured. Exact copy is highest priority. DO NOT use 'October 10 Forum'. DO NOT use the old 'To everyone who attended...' paragraph or old headline. NO decorative circles, no circular page badge, no wavy footer, no new people, no QR codes, no web UI buttons. One premium community-facing closing image.

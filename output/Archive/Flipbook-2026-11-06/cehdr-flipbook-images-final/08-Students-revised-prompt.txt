@@ -1,0 +1,22 @@
+Use case: compositing / editorial page design.
+Create ONE finished landscape 3:2 flipbook page IMAGE, directly generated raster artwork, not a photographed booklet, presentation slide, web interface or PDF mockup.
+Image 1 is the current Page 8 edit target and palette/header/typography reference. Image 2 is the ORIGINAL actual volunteer GROUP PHOTOGRAPH and must replace its rendered group image. Image 3 is actual volunteer action photo 1, Image 4 is actual volunteer action photo 2. Image 5 is the EXACT SHARED FOOTER ART reference.
+Preserve the actual people in these original photographic inputs: identities, faces, clothing, skin tones, count and positions. No invented people, no repainted or morphed faces. All group members must be visible within the large group-photo panel, no cut-off people. Use clean rounded RECTANGULAR photographic frames only, modest corner radius. No circles, ovals, arches, blobs, diagonal masks or irregular photo crops.
+
+PRIMARY CHANGE: replace the short generic text and big extra yellow thank-you box from Image 1 with the EXACT story below. The page must feel airy and uncluttered. The photographs remain the focus. A refined layout can use a large group photo on the left, two much smaller action-photo panels adjacent/below it, and a connected text column on the right. Keep the group photo dominant, action photos secondary. No extra framed thank-you callout. No generic pictogram badges. No decorative icons. No giant title that crowds the photos or body text. Clear visual hierarchy, generous ivory breathing space and restrained golden divider lines.
+
+EXACT TEXT, no paraphrases or omitted words:
+Masthead: "UC Irvine · CEHDR"
+Headline: "They Showed Up and Showed Out."
+First paragraph: "UCI student volunteers helped power the Forum from setup through tear-down, supporting registration, hospitality, participant assistance, evaluations, resource distribution, and event logistics."
+Second paragraph: "For students, the day was also a lesson in community-engaged public health:"
+Final emphasized sentence immediately beneath the second paragraph: "Preparedness looks different when someone is older, living with dementia, managing a disability, or caring for someone else."
+Keep these paragraphs and final sentence as ONE connected readable text block. Emphasize the final sentence with typography or a small gold rule, not an extra large colored box.
+Footer text: "Thank you for showing up for one another."
+Small plain page number: "08". Not enclosed in a circle or badge.
+
+STYLE: preserve the approved rich peacock teal, deep UCI navy, warm ivory, luminous golden yellow and very restrained burnt-orange accents. Elegant readable editorial headline and humanist sans-serif body. Relevant disaster-themed illustration in upper-right header can remain as in target, but no irrelevant scenery, trees, flowers or mountains. Do not add new imagery.
+
+CRITICAL FOOTER REQUIREMENT: use Image 5 as the shared footer artwork, preserving EVERY item exactly in relative arrangement/proportion: left flame/smoke, rainfall/water ripples, cracked earth and seismic line; central teal/navy band and gold trim; right radio, CEHDR backpack, water bottle, flashlight, stack of papers and clipboard. DO NOT omit, reinvent, restyle, simplify or rearrange the footer items. ONLY change its wavy OUTER BOUNDARY into a straight HORIZONTAL top boundary and flat footer band, while all internal objects and disaster imagery remain unchanged. The page footer must be straight, not a wavy ribbon, curved gold outline or swooping silhouette. Keep the preparedness objects naturally overlapping above the straight footer if needed, as in reference. Replace footer sentence with the specified page sentence. Enough separation from body text/photos, do not let footer obscure anyone or any text.
+
+All exact text should be crisp and legible. No new facts, names, attribution, em dashes, circles, logos or filler text. ONE final 3:2 page image only.

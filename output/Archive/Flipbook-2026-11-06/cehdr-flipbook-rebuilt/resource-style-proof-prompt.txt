@@ -1,0 +1,46 @@
+Use case: ads-marketing / compositing.
+Create ONE finished landscape 3:2 flipbook RESOURCE PAGE as a directly generated graphic design image. This is a style approval proof for a community-facing CEHDR UC Irvine event keepsake. It needs to be exciting, gorgeous, warm, highly legible and genuinely art-directed, not a document, report, PowerPoint slide, HTML layout, dashboard, or page of six plain boxes.
+
+PALETTE: a luminous warm ivory/cream ground with confident deep UCI navy and golden yellow, plus rich peacock teal, sunset persimmon/coral and a restrained deep plum. Saturated sophisticated color-blocked ribbon tabs and natural illustrated collage elements. Cream negative space is essential. NOT beige and navy monotony; NOT rainbow/childish. Aim for a premium community arts magazine blending real photographs and beautiful custom preparedness/disaster-themed graphics.
+
+REFERENCE ROLES:
+Image 1 real event photo: use as the photographic thumbnail for the forum video, maintaining the exact actual people/identities/faces/skin/clothing/expression. Crop tastefully. Do not repaint, invent or morph people.
+Image 2 actual emergency kit photograph/video title card: preserve as the image thumbnail for the kit-personalization video. Keep real backpack and supplies visible.
+Image 3 existing 'Get Your Phone Ready' publication: use ONLY as a small flat image/printed-guide thumbnail. Do not extract or generate any people from its cover.
+Image 4 existing 'Preparedness Kit Guide' cover: use ONLY as a small flat guide-cover thumbnail. Do not extract or generate any people from this cover.
+Image 5 Joy & Pain page: WARMTH/ARTISTRY/FOOTER INTEGRATION REFERENCE ONLY. Do NOT copy its illustrated people, text, statistics, icon rows, or diagram layout.
+
+COMPOSITION: An expressive elegant oversized headline at upper left, inviting smaller subheading. Beneath it, six compelling IMAGE-LED RESOURCE TILES in a carefully balanced asymmetrical bento/editorial collage. Some photographic landscape video thumbnails, some upright guide-cover cutouts with subtle shadows and color backplates. Plenty of room between resources; variable thumbnail sizes, but all six headings equally easy to find and read. Use refined play triangles only on the TWO VIDEO tiles. Make a coherent page rather than a jumble of floating objects. For the two guides with no supplied covers use tastefully designed typographic printed-booklet thumbnails, NOT fictitious people/photo scenes. Do not replace imagery with QR codes or generic outlined icons. No hyperlinks/URLs are necessary on this style proof; clickable hotspots will be added separately later.
+
+EXACT PAGE COPY, no other text:
+Small masthead: 'UC Irvine · CEHDR'
+Main headline: 'Take the learning home.'
+Subheading: 'The forum ended. Your next step starts here.'
+Six resources, each exactly once:
+1. 'Watch the Community Forum'
+   'Revisit the conversation.'
+   Small label 'WATCH'
+   Use Image 1, video play triangle.
+2. 'Personalize Your Preparedness Kit'
+   'Make your kit work for your household.'
+   Small label 'WATCH'
+   Use Image 2, video play triangle. This is NOT the forum recording.
+3. 'Orange County Caregiver Resource Guide'
+   'Find local support for caregivers and families.'
+   Small label 'EXPLORE'
+   Typographic booklet cover, no invented people.
+4. 'Get Your Phone Ready'
+   'Small steps for a safer tomorrow.'
+   Small label 'OPEN GUIDE'
+   Use Image 3 as actual publication thumbnail.
+5. 'Preparedness Kit Guide'
+   'Keep the essentials close.'
+   Small label 'OPEN GUIDE'
+   Use Image 4 as actual publication thumbnail.
+6. 'Event Program'
+   'Meet the speakers and revisit the day.'
+   Small label 'OPEN BOOKLET'
+   Typographic booklet thumbnail, no invented people.
+Footer tagline: 'Keep learning. Keep planning. Stay connected.'
+
+ILLUSTRATED FOOTER / EDGES: a beautiful integrated flowing disaster-preparedness vignette, limited to bottom 12-15% and a little at corners: California-style hills and palms, tiny tasteful symbolic wildfire terrain at far left, sinuous teal flood/wind shapes transitioning into a warm sun at right, actual emergency kit-inspired navy backpack, radio, flashlight, water bottle and tidy documents. Make these tangible beautifully rendered editorial illustrations with clean silhouette and tactile print/collage texture, NOT cheap clipart or AI icon badges. No new people anywhere. Footer should frame content, not overpower resources or become a full disaster scene. Gold/plum/teal accents woven through. Bright, optimistic overall. Do not create any new human figures, heads, hands, silhouettes, or faces. Do not alter the people in the real event photograph. No generated people. NO QR CODES. NO RIGID CORPORATE TEMPLATE. NO mockup surroundings. ONE SINGLE PAGE IMAGE. All copy accurately spelled and large enough to read.

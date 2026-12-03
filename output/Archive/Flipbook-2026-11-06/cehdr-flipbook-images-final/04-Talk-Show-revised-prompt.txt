@@ -1,0 +1,31 @@
+Use case: compositing / ads-marketing. Create ONE finished landscape 3:2 high-quality graphic-design IMAGE for page 4 of a community-facing UC Irvine CEHDR event flipbook. Do not make a webpage, PowerPoint slide, PDF, multiple-page contact sheet or physical-book mockup.
+STYLE: premium lively mature editorial keepsake. Luminous warm cream background, rich peacock teal #007B82, deep UCI navy #002855, golden yellow #FFB511, restrained burnt-orange accents. Large expressive bold italic serif headline, readable humanist sans-serif body and labels. Small gold underline. Upper-right shallow illustrated paper-cut border of wildfire flame/smoke, teal flood/rain, cracked-earth/seismic and heat motifs. Footer is a STRAIGHT HORIZONTAL teal/navy band with a thin straight gold top rule. NO WAVY footer or wavy edge, no swoosh-shaped footer. Small realistic emergency backpack/radio/flashlight still life at far lower right is optional, restrained. No flowers, trees, mountains, landscapes or circles. This should be warm and dynamic with generous cream negative space, not a rigid corporate lecture slide. No decorative body icons, no circular badges, no circles or round portrait masks anywhere. Clean modest rounded-RECTANGLE photo frames ONLY.
+
+PEOPLE / SOURCE IMAGES, exact mapping:
+Image 1: actual Dr. Karen D. Lincoln, wearing BLACK jacket, gold-rim GLASSES, long locs, gesturing seated at talk show. Use her actual face/body/expression unchanged; crop the actual supplied image tastefully.
+Image 2: actual Tia Delaney-Stewart, wearing cream/floral cardigan, large amber glasses, short natural hair, holding microphone and gesturing. Use her actual candid photo unchanged.
+Image 3: actual Kacie Deters, foreground woman in OLIVE GREEN with hair tied back, speaking/gesturing seated. Crop only her into her separate panel. Do NOT label any background woman as Kacie.
+Image 4: actual Claudia M. Davis, foreground smiling woman in ROYAL BLUE with brown locs and NO glasses. Crop her actual candid moment into separate panel, exclude the back of the other person's head where possible. She is NOT Dr Lincoln.
+Image 5: actual Dr. Marizen Ramirez, woman in blue-and-white STRIPED blouse and GLASSES, speaking with microphone, hair tied back. Crop her actual candid moment into her own panel.
+Use ALL FIVE separate candid photographic panels, one per person. No studio headshots or invented people. Do not swap names, do not regenerate faces or alter expressions. Use actual photographic compositing, keep authentic clothes, skin tones, hairstyles, glasses and stage context intact. No duplicate people. NO new human figures, faces, silhouettes or hands. If another person is visible in the source, crop that background away instead of synthesizing a new solo portrait.
+
+LAYOUT: headline, a short clear introductory paragraph beneath it, then a balanced gallery of FIVE equally respectful separate candid panels with names and short role lines immediately adjacent/below. An elegant five-column photo-led arrangement can work if all long role labels remain readable. Keep people roughly equal visual importance; special guest should not be oversized. Use the cream whitespace and restrained navy/teal caption bands to maintain hierarchy, no giant plain boxes. Names and roles exact. Preserve correct identities. No cramped or clipped text.
+
+EXACT COPY, no paraphrasing or omissions:
+Masthead: 'UC Irvine · CEHDR'
+Headline: 'A Conversation, Not a Lecture.'
+Intro: 'Dr. Karen D. Lincoln guided a live Talk Show that moved from healthy longevity and brain health to caregiving, dementia, and emergency preparedness.'
+Panel 1: 'Karen D. Lincoln'
+Role: 'Host • Healthy longevity & health equity'
+Panel 2: 'Tia Delaney-Stewart'
+Role: 'Caregiving & nursing'
+Panel 3: 'Kacie Deters'
+Role: 'Brain health, dementia & cognitive decline'
+Panel 4: 'Claudia M. Davis'
+Role: 'Nursing, health equity & community health'
+Panel 5 label: 'Special guest:'
+Name: 'Dr. Marizen Ramirez'
+Footer: 'Expert knowledge, in conversation with community.'
+Page number '04' as small ordinary text, NOT in a circle or circular badge.
+
+Only these words. No affiliations, academic bios, invented claims, emojis, QR codes, or em dashes. All lettering crisp, accurately spelled, easy to read. NO CIRCLES. STRAIGHT FOOTER. One landscape 3:2 page image.

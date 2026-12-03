@@ -1,0 +1,49 @@
+Use case: compositing / ads-marketing.
+Create ONE revised PAGE 9 of the CEHDR community event flipbook as a directly generated landscape 3:2 page IMAGE. It should be community-facing, elegant, exciting and readable, not an academic slide, PDF layout, web UI or physical book mockup.
+
+REFERENCE ROLES:
+Image 1: current Page9 palette, header and readable verified public contacts. Keep approved navy, rich teal, warm ivory, luminous golden-yellow typography/accent style and current upper-right disaster artwork.
+Image 2: ACTUAL original vendor-table photograph. Use it as a photographic insert, preserving all real faces, skin, clothing, objects and scene unchanged. Do NOT generate new people.
+Image 3: Muskan original cover montage, as a source of ACTUAL photos ONLY. Extract ONLY the middle-right OUTDOOR RESOURCE FAIR / BLUE CANOPIES scene, not its Dr Lincoln portrait, other people, title panel or any other image. Use this as a second real photo insert. No names attached to photographic subjects. Do not copy montage layout.
+Image 4: EXACT SHARED FOOTER ART, critically important. Preserve ALL its objects, their arrangement and proportions: left flame/smoke, rainfall/water ripples, cracked earth and seismic line, central teal/navy band and gold trim, right radio, actual CEHDR backpack, water bottle, flashlight, stack of papers and clipboard. DO NOT omit, reinterpret, replace, resize disproportionately, restyle, simplify or rearrange these items. ONLY straighten the wavy OUTER BOUNDARIES into straight HORIZONTAL footer boundaries and straight gold rule. All internal objects/artwork remain. Footer objects may naturally overlap upward from straight band as in reference. Replace sentence with exact Page9 footer text specified below.
+
+PAGE CONTENT:
+Small masthead 'UC Irvine · CEHDR'.
+Exact headline 'Preparedness Takes a Community.'
+Exact introduction 'Community organizations helped attendees connect with services and trusted resources before and after the Talk Show.'
+Use two genuine resource-fair photos as a carefully sized pair of clean rounded-RECTANGLE photographic tiles, perhaps a concise photo strip beneath introduction or along one side. Do not over-size them at expense of contact legibility. Clean modest corner radius, cream gutters, no ovals/blobs/wavy photo masks.
+Main body: SIX verified organization contact cards, 2 columns × 3 rows, clear name hierarchy and consistent readable type. Light ivory/teal backplates and restrained thin gold dividers; generous spacing. NO organization logos, NO circles, NO pictograms, NO badges. Text only inside contact cards, no fake marks or trademark symbols. Include EXACT copy:
+'Alzheimer’s Association'
+'Dementia and caregiver support'
+'(800) 272-3900 · 24/7 helpline'
+'alz.org/oc'
+
+'Alzheimer’s Orange County'
+'Dementia education and family support'
+'(844) 373-4400 · Helpline'
+'alzoc.org'
+
+'CalOptima Health'
+'Health coverage and member resources'
+'(888) 587-8088 · Medi-Cal service'
+'caloptima.org'
+
+'American Red Cross'
+'Disaster preparedness and support'
+'(714) 481-5300 · Orange County'
+'redcross.org/SoCal'
+
+'Caregiver Resource Center OC'
+'Support for family caregivers'
+'(800) 543-8312'
+'caregiveroc.org'
+
+'Orange County Fire Authority'
+'Fire safety and preparedness'
+'(714) 573-6000 · Headquarters'
+'ocfa.org'
+
+Small readable note 'Public contact details checked November 6, 2026. For immediate danger, call 911.'
+Footer exact sentence 'Local connections. Support beyond the event.'
+Small page number '09'.
+Include ONLY these six organizations, NOT Irvine HOPE or CEHDR TECH. Do not add personal names/contact data. No extra numbers, slogans, organizations or invented claims. NO QR codes. Preserve all phone digits and URLs exactly. Do not generate any humans, heads, hands, silhouettes or faces. Use only supplied genuine photo scenes. The exact shared footer is mandatory with STRAIGHT outer boundaries, not a wavy or simplified footer. One flat finished page image.
